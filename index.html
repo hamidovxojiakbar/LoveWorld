@@ -140,7 +140,11 @@
     </nav>
 
     <section id="sher">
-      <div class="card">
+      <button class="love-btn" onclick="openSher()">
+        🌹 Sevgi She'rini Och 🌹
+      </button>
+
+      <div class="card" id="sherCard" style="display: none">
         <h2>🌹 Sevgi Haqida She'r 🌹</h2>
 
         <p>
@@ -151,13 +155,17 @@
           Har bir nafasim aytar faqat ismingni.<br /><br />
 
           Dunyo go'zal bo'lar yonimda bo'lsang,<br />
-          Qalbimda yashaysan eng yorqin nur bo'lib.<br />
+          Qalbimda yashaysan eng yorqin nur bo'lib.
         </p>
       </div>
     </section>
 
     <section id="izhor">
-      <div class="card">
+      <button class="love-btn" onclick="openIzhor()">
+        ❤️ Sevgi Izhorini Och ❤️
+      </button>
+
+      <div class="card" id="izhorCard" style="display: none">
         <h2>❤️ Sevgi Izhori ❤️</h2>
 
         <p>
@@ -165,17 +173,10 @@
           quvonch olib kiradi. Men seni juda qadrlayman va qalbimdagi hislarni
           yashira olmayman.
           <br /><br />
-          Men Seni Sevaman ❤️
+          ❤️ Men Seni Sevaman ❤️
         </p>
-
-        <button class="love-btn" onclick="showLove()">
-          Yuragimdagi So'zni Och
-        </button>
-
-        <div id="message">❤️ Sen mening eng go'zal hikoyamsan ❤️</div>
       </div>
     </section>
-
     <footer>❤️ Sevgi bilan yaratilgan ❤️</footer>
 
     <script>
